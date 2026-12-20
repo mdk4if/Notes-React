@@ -1,16 +1,54 @@
-# React + Vite
+# Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sticky-notes application built with React. Users can create notes with a title and body, search their notes, edit existing entries, and delete notes. Notes are saved in browser local storage.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Create notes with a title and body.
+- Generate a unique identifier for each new note.
+- Record the creation date for each note.
+- Search notes by matching text in the title or body.
+- Edit and update existing notes.
+- Delete notes.
+- Persist notes in `localStorage` across page refreshes.
+- Manage form and list interactions with React state and effects.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- Browser `localStorage`
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/mdk4if/Notes-React.git
+cd Notes-React
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (normally `http://localhost:5173`).
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Data Storage
+
+Notes are stored locally in the browser under the `notes` key. Data is browser-specific and is not synchronized between devices.
+
+## Repository
+
+[github.com/mdk4if/Notes-React](https://github.com/mdk4if/Notes-React)
